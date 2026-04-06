@@ -1,0 +1,6 @@
+body { font-family: sans-serif; background-color: #f4f4f4; display: flex; justify-content: center; padding: 50px; }
+.container { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; width: 300px; }
+#avatar { width: 150px; border-radius: 50%; border: 3px solid #007bff; }
+.stats { list-style: none; padding: 0; margin: 20px 0; text-align: left; }
+.stats li { margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+#profile-link { display: block; background: #007bff; color: #fff; text-decoration: none; padding: 10px; border-radius: 4px; }
