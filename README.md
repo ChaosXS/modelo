@@ -6,6 +6,8 @@ Repositório que reúne vários diretórios de exercícios e modelos, incluindo 
 
 ## Como executar ou explorar
 
-A configuração de build exige revisão: o `package.json` contém marcadores de conflito de merge e o `gulpfile.js` está vazio. Os diretórios originais foram mantidos.
+O conflito do manifesto foi resolvido e uma tarefa básica de Sass foi adicionada. Com Node.js instalado, execute `npm ci` e `npm run build`; `npm run watch` acompanha alterações. Os diretórios originais foram mantidos.
 
 Projeto de estudo. A execução não foi validada nesta revisão.
+
+O manifesto JSON e a sintaxe do Gulpfile foram verificados. A compilação não foi executada porque as dependências não estavam disponíveis no ambiente de teste.
