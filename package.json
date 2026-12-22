@@ -1,14 +1,13 @@
 {
-<<<<<<< HEAD
   "name": "gulp",
   "version": "1.0.0",
-  "description": "",
+  "private": true,
+  "description": "Exercício de compilação de Sass com Gulp",
   "license": "ISC",
-  "author": "",
   "type": "commonjs",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "gulp",
+    "watch": "gulp watch"
   },
   "devDependencies": {
     "gulp": "^5.0.1",
@@ -16,26 +15,3 @@
     "sass": "^1.97.2"
   }
 }
-=======
-  "name": "exm16",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "gulp": "gulp",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "gulp": "^5.0.1",
-    "gulp-imagemin": "^7.1.0",
-    "gulp-sass": "^6.0.1",
-    "gulp-sourcemaps": "^3.0.0",
-    "gulp-uglify": "^3.0.2",
-    "sass": "^1.93.2"
-  }
-}
->>>>>>> 085763787313c22adee3accdfa9f5cf880735473
