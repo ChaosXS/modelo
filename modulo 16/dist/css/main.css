@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f7f1;
+  color: #202b21;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  width: min(1040px, 100% - 32px);
+  margin: 48px auto;
+}
+
+h1 {
+  color: #386641;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+figure {
+  margin: 0;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 12px;
+}

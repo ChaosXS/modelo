@@ -74,3 +74,12 @@ footer {
     text-align: center;
     padding: 10px;
 }
+
+.noticia-placeholder {
+  width: min(100%, 300px); min-height: 150px; margin: 0 auto;
+  display: grid; place-items: center; padding: 16px; box-sizing: border-box;
+  color: #475569; background: #e2e8f0; border-radius: 6px;
+  font-size: 0.9rem;
+}
+.home-link { color: #fff; text-underline-offset: .2em; }
+nav ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }

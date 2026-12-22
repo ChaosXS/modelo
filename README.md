@@ -8,6 +8,11 @@ Repositório que reúne vários diretórios de exercícios e modelos, incluindo 
 
 O conflito do manifesto foi resolvido e uma tarefa básica de Sass foi adicionada. Com Node.js instalado, execute `npm ci` e `npm run build`; `npm run watch` acompanha alterações. Os diretórios originais foram mantidos.
 
-Projeto de estudo. A execução não foi validada nesta revisão.
+Projeto de estudo.
 
-O manifesto JSON e a sintaxe do Gulpfile foram verificados. A compilação não foi executada porque as dependências não estavam disponíveis no ambiente de teste.
+Os builds Gulp foram executados na revisão local.
+
+O módulo 16 inclui uma galeria simples com os recursos de natureza já presentes no projeto. Entre em modulo 16, execute npm ci e npm exec -- gulp para compilar/copiar as imagens e abra index.html. A tarefa opcional npm exec -- gulp optimizeImages requer os binários do imagemin.
+
+## Revisão local — 22/12/2026
+Galeria e portal de notícias abrem no Chromium; Gulp do módulo 16 compila e copia imagens binárias intactas. As imagens ausentes do portal são representadas por espaços reservados. Otimização opcional não validada.

@@ -1,6 +1,5 @@
 const gulp = require('gulp');
 const sass = require('gulp-sass')(require('sass'));
-const imagemin = require('gulp-imagemin');
 const uglify = require('gulp-uglify');
 
 // Tarefa de SASS
@@ -10,9 +9,16 @@ function compilaSass() {
         .pipe(gulp.dest('./dist/css'));
 }
 
-// Tarefa de Imagens
+// Copia os arquivos binários sem corrompê-los no Gulp 5.
+function copiaImagens() {
+    return gulp.src('./src/images/**/*', { encoding: false })
+        .pipe(gulp.dest('./dist/images'));
+}
+
+// Otimização opcional: requer os binários de imagem do imagemin.
 function comprimeImagens() {
-    return gulp.src('./src/images/**/*')
+    const imagemin = require('gulp-imagemin');
+    return gulp.src('./src/images/**/*', { encoding: false })
         .pipe(imagemin())
         .pipe(gulp.dest('./dist/images'));
 }
@@ -25,4 +31,5 @@ function comprimeJS() {
 }
 
 // ESSA LINHA É OBRIGATÓRIA PARA O COMANDO "npx gulp" FUNCIONAR:
-exports.default = gulp.parallel(compilaSass, comprimeImagens, comprimeJS);
+exports.default = gulp.parallel(compilaSass, copiaImagens, comprimeJS);
+exports.optimizeImages = comprimeImagens;
